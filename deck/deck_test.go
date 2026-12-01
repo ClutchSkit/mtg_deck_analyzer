@@ -74,7 +74,7 @@ func TestParseDeckListText(t *testing.T) {
 		t.Fatalf("Error parsing deck: %v", err)
 	}
 	if len(parseErrors) != 0 {
-		t.Fatalf("Expected 0 lines witth parse errors, got: %d", len(parseErrors))
+		t.Fatalf("Expected 0 lines with parse errors, got: %d", len(parseErrors))
 	}
 	if len(decklist) != 5 {
 		t.Fatalf("Expected 5 cards, got %d", len(decklist))
